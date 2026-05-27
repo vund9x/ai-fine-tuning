@@ -1,0 +1,5 @@
+# Ignore everything in the root directory
+# /*
+__pycache__/
+
+# But do not ignore these specific files and directories
