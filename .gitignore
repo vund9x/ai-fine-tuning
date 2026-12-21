@@ -1,5 +1,10 @@
 # Ignore everything in the root directory
 # /*
 __pycache__/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
 
 # But do not ignore these specific files and directories
